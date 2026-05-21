@@ -8,8 +8,8 @@ This pipeline was validated end-to-end on four public 10x Genomics 3' v3 samples
 |---|---|---|---|---|---|
 | [SRR21064278](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21064278) | Element AVITI | ~1,000 | 63 M | 4.3 GB | Small-sample stress test (doublet detection on low UMI counts) |
 | [SRR21064279](https://www.ncbi.nlm.nih.gov/sra/?term=SRR21064279) | Element AVITI | ~10,000 | 522 M | 36 GB | Large-sample throughput validation |
-| [SRR33398036](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33398036) | Illumina HiSeq | ~13,000 | 310 M | 21 GB | scCLEAN / Jumpcode depleted, treated arm |
-| [SRR33398039](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33398039) | Illumina HiSeq | ~13,000 | 310 M | 21 GB | Matched untreated control |
+| [SRR33398036](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33398036) | Illumina NextSeq 2000 | ~13,000 | 310 M | 21 GB | scCLEAN / Jumpcode depleted, treated arm |
+| [SRR33398039](https://www.ncbi.nlm.nih.gov/sra/?term=SRR33398039) | Illumina NextSeq 2000 | ~13,000 | 310 M | 21 GB | Matched untreated control |
 
 All four samples use 10x 3' v3 chemistry, so the same barcode-and-UMI layout is exercised. Only the sequencing platform (and one experimental treatment) varies.
 
@@ -57,6 +57,6 @@ The example MTX matrix (`results-with-cDNA-onlyAlignments/SRR21064278/filtered_m
 | SRR33398036 | 310,000,000 | 91.2% | 11.4% |
 | SRR33398039 | 310,000,000 | 91.1% | 10.8% |
 
-The AVITI samples come out of the sequencer at higher base quality and lower duplication than the Illumina HiSeq samples; this is consistent with the platform vendors' published quality claims and is a useful sanity check on the FASTP step.
+The AVITI samples come out of the sequencer at higher base quality and lower duplication than the Illumina NextSeq 2000 samples; this is consistent with the platform vendors' published quality claims and is a useful sanity check on the FASTP step.
 
 See [Quick vs Full Mode Comparison](Quick-vs-Full-Comparison) for the alignment, cell calling, and doublet metrics in detail.

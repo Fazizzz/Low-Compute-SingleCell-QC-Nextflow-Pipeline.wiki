@@ -4,7 +4,7 @@ Welcome to the wiki for **scq: SingleCell Quick QC** (main repo: [Low-Compute-Si
 
 ## What you will find here
 
-- **[Validation Dataset](Validation-Dataset)** - The four public scRNA-seq samples used to validate the pipeline, where they came from, and why each one was chosen. Covers the multi-platform aspect (Element AVITI vs. Illumina HiSeq) and the scCLEAN (Jumpcode) pseudo-experiment.
+- **[Validation Dataset](Validation-Dataset)** - The four public scRNA-seq samples used to validate the pipeline, where they came from, and why each one was chosen. Covers the multi-platform aspect (Element AVITI vs. Illumina NextSeq 2000) and the scCLEAN (Jumpcode) pseudo-experiment.
 - **[Quick vs Full Mode Comparison](Quick-vs-Full-Comparison)** - Side by side numbers for the two pipeline modes across all four samples. Includes the headline finding (a low-UMI AVITI sample's doublet rate collapses from a flagged 90 percent in quick mode to a realistic 3.7 percent in full mode), and the cost / time tradeoff that motivates having two modes in the first place.
 
 The pre-rendered HTML reports for both modes are also browsable directly in the main repo under `results-with-cDNA-onlyAlignments/` (quick) and `results-with-splicedAlignments/` (full). The wiki tables here summarize what those reports show.
