@@ -34,6 +34,12 @@ scCLEAN uses CRISPR/Cas9 to deplete high-abundance ribosomal and mitochondrial t
 
 Reproducing this published effect with no kit-specific code or tuning is the strongest evidence that the pipeline measures what users expect it to measure.
 
+### Why this matters as a perturbation analogue
+
+Beyond validating the depletion signal itself, the scCLEAN pair is structurally similar to a [Perturb-seq](https://en.wikipedia.org/wiki/Perturb-seq) experiment: a controlled CRISPR-Cas9 perturbation applied to one arm, with a matched untreated arm sequenced under the same chemistry and library prep. If the pipeline can detect a CRISPR-driven transcript depletion (mitochondrial reads cut by ~240x in this case) at the QC layer, then biological perturbations of comparable magnitude (Perturb-seq gene knockouts, knockdowns, or activations) should in principle also be visible at the same level. The scCLEAN samples are therefore not only a depletion-kit validation; they are a positive control that the QC layer is sensitive enough to catch the kind of differential signal that downstream Perturb-seq analyses rely on.
+
+This pipeline does not itself perform perturbation-level statistics (differential expression, MOI estimation, sgRNA assignment, etc.); those remain downstream of the count matrices the pipeline emits. But producing trustworthy per-cell counts and QC metrics from a CRISPR-perturbed library is the prerequisite for any of that downstream work.
+
 ### Small vs large samples
 
 SRR21064278 (~1K cells) and SRR21064279 (~10K cells) provide two scale points within the same platform. The small sample stresses the doublet-detection model (Scrublet's k-nearest-neighbour approach has higher variance at low UMI counts) and the cell-calling knee detector. The large sample stresses kallisto bus throughput and bustools sort memory.
